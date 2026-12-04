@@ -99,5 +99,13 @@ Run the tests with:
 $ composer test
 ``` 
 
+## SDKs in other languages
+
+| SDK | Sending (v1) | Bounces | Complaints | Contact lists & contacts (v2) | Email templates (v2) |
+| --- | --- | --- | --- | --- | --- |
+| [inboxroad-php](https://github.com/inboxroad/inboxroad-php) | ✅ | — | — | — | — |
+| [inboxroad-go](https://github.com/inboxroad/inboxroad-go) | ✅ | — | — | — | — |
+| [inboxroad-python](https://github.com/inboxroad/inboxroad-python) | ✅ | ✅ | ✅ | ✅ | ✅ |
+
 ## Bug Reports
 Report [here](https://github.com/inboxroad/inboxroad-php/issues).
