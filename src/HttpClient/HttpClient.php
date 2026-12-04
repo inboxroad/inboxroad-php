@@ -56,7 +56,7 @@ class HttpClient implements HttpClientInterface
         /** @phpstan-ignore-next-line offsetAccess.nonOffsetAccessible */
         if (empty($options['headers']['Authorization'])) {
             /** @phpstan-ignore-next-line offsetAccess.nonOffsetAccessible */
-            $options['headers']['Authorization'] = sprintf('Basic %s', $apiKey);
+            $options['headers']['X-API-Key'] = $apiKey;
         }
 
         $this->client = new Client($options);
