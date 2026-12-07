@@ -101,3 +101,24 @@ $ composer test
 
 ## Bug Reports
 Report [here](https://github.com/inboxroad/inboxroad-php/issues).
+
+## API resources
+
+Use `$client->resources()` to retrieve bounces and complaints, list or create
+contact lists and contacts, and read email templates and their usage.
+
+```php
+$client = new Inboxroad\Inboxroad($httpClient);
+$response = $client->resources()->bounces(['page' => 1]);
+```
+
+See the [API documentation](https://webapi.inboxroad.com/overview/) for
+supported filters and request payloads. Responses expose the HTTP code and body.
+
+## SDKs in other languages
+
+| SDK | Send email (v1) | Bounces and complaints (v1) | Contact lists and contacts (v2) | Email templates (v2) |
+| --- | --- | --- | --- | --- |
+| [PHP](https://github.com/inboxroad/inboxroad-php) | Yes | Yes | List and create | Read and inspect usage |
+| [Go](https://github.com/inboxroad/inboxroad-go) | Yes | Yes | List and create | Read and inspect usage |
+| [Python](https://github.com/inboxroad/inboxroad-python) | Yes | Yes | List/create lists and create contacts | Read and inspect usage |
