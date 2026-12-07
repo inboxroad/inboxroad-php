@@ -6,6 +6,7 @@ namespace Inboxroad;
 
 use Inboxroad\Api\Messages;
 use Inboxroad\Api\MessagesInterface;
+use Inboxroad\Api\Resources;
 use Inboxroad\HttpClient\HttpClient;
 
 /**
@@ -29,5 +30,10 @@ readonly class Inboxroad implements InboxroadInterface
     public function messages(): MessagesInterface
     {
         return new Messages($this->httpClient);
+    }
+
+    public function resources(): Resources
+    {
+        return new Resources($this->httpClient);
     }
 }
